@@ -39,24 +39,24 @@ function Hero() {
         {/* Buttons */}
         <div className="flex gap-5 mt-10">
 
-  {/* View Resume */}
-  <a
-    href="/resume.pdf"
-    target="_blank"
-    rel="noreferrer"
-    className="bg-blue-600 hover:bg-blue-500 transition-all px-6 py-3 rounded-xl text-white font-semibold shadow-lg hover:shadow-blue-500/30"
-  >
-    View Resume
-  </a>
+ {/* View Resume */}
+<a
+  href="/resume.pdf"
+  target="_blank"
+  rel="noreferrer"
+  className="bg-blue-600 hover:bg-blue-500 transition-all px-6 py-3 rounded-xl text-white font-semibold shadow-lg hover:shadow-blue-500/30"
+>
+  View Resume
+</a>
 
-  {/* Download Resume */}
-  <a
-    href="/resume.pdf"
-    download
-    className="border border-slate-700 hover:border-slate-400 transition-all px-6 py-3 rounded-xl text-white"
-  >
-    Download
-  </a>
+{/* Download Resume */}
+<a
+  href="/resume.pdf"
+  download
+  className="border border-slate-700 hover:border-slate-400 transition-all px-6 py-3 rounded-xl text-white px-6 py-3 rounded-xl"
+>
+  Download Resume
+</a>
 
 </div>
 
