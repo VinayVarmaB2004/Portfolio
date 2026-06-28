@@ -89,11 +89,12 @@ function Hero() {
 
           <div className="absolute w-80 h-80 rounded-full bg-blue-500 blur-3xl opacity-30"></div>
 
-          <img
-            src="/ecavp.jpg"
-            alt="Vinay Bodakonda"
-            className="w-72 h-72 rounded-full object-cover border-4 border-blue-500 z-10"
-          />
+          {/* Profile Image */}
+<img
+  src="/ecavp.jpg"
+  alt="Vinay Bodakonda"
+  className="w-72 h-72 rounded-full object-cover border-4 border-blue-500 z-10"
+/>
 
         </div>
       </motion.div>
