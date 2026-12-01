@@ -1,1 +1,4 @@
 @import "tailwindcss";
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

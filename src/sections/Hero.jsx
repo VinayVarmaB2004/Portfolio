@@ -3,102 +3,69 @@ import { motion } from "framer-motion";
 
 function Hero() {
   return (
-    <section
-      id="home"
-      className="flex flex-col lg:flex-row items-center justify-between max-w-7xl mx-auto px-8 py-20"
-    >
+    <section id="home" className="relative flex min-h-[90vh] items-end overflow-hidden bg-[#141414]">
+      {/* Billboard image (swap object-top / opacity if the crop needs tuning) */}
+      <img
+        src="/ecavp.jpg"
+        alt="Vinay Bodakonda"
+        className="absolute right-0 top-0 h-full w-full object-cover object-top opacity-40 md:w-3/5 md:opacity-70"
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#141414] via-[#141414]/70 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#141414] to-transparent" />
 
-      {/* Left Side */}
       <motion.div
-        className="lg:w-1/2"
+        className="relative z-10 max-w-xl px-4 pb-32 pt-44 md:px-12"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <p className="text-blue-400 text-lg mb-3">
-          👋 Hello, I'm
-        </p>
-
-        <h1 className="text-6xl font-bold leading-tight">
-          <span className="bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">
-            Vinay
-          </span>
+        <p className="mb-4 text-lg font-semibold text-neutral-300">Open to roles in</p>
+        <h1 className="text-3xl font-black leading-tight text-white md:text-5xl">
+          Full-Stack Developer
           <br />
-          <span className="text-white">Bodakonda</span>
+          Data Analyst
+          <br />
+          AI & ML Engineer
         </h1>
 
-        <h2 className="text-2xl text-slate-300 mt-5">
-          Data Analyst | AI & ML Engineer
-        </h2>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a
+            href="https://www.findmytutorapp.info"
+            target="_blank"
+            rel="noreferrer"
+            className="rounded bg-red-600 px-7 py-3 font-bold text-white transition hover:bg-red-500"
+          >
+            ▶ Visit Find My Tutor
+          </a>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="rounded bg-white px-7 py-3 font-bold text-black transition hover:bg-white/80"
+          >
+            ▶ View Resume
+          </a>
+          <a
+            href="/resume.pdf"
+            download
+            className="rounded bg-neutral-500/60 px-7 py-3 font-bold text-white transition hover:bg-neutral-500/40"
+          >
+            Download Resume
+          </a>
+        </div>
 
-        <p className="text-slate-400 mt-6 text-lg leading-8 max-w-xl">
-          Transforming data into actionable insights through analytics,
-          visualization, and machine learning.
-        </p>
-
-        {/* Buttons */}
-        <div className="flex gap-5 mt-10">
-
- {/* View Resume */}
-<a
-  href="/resume.pdf"
-  target="_blank"
-  rel="noreferrer"
-  className="bg-blue-600 hover:bg-blue-500 transition-all px-6 py-3 rounded-xl text-white font-semibold shadow-lg hover:shadow-blue-500/30"
->
-  View Resume
-</a>
-
-{/* Download Resume */}
-<a
-  href="/resume.pdf"
-  download
-  className="border border-slate-700 hover:border-slate-400 transition-all px-6 py-3 rounded-xl text-white px-6 py-3 rounded-xl"
->
-  Download Resume
-</a>
-
-</div>
-
-        {/* Social */}
-        <div className="flex items-center gap-6 mt-10 text-slate-300">
-
-          <a href="https://github.com/VinayVarmaB2004" target="_blank" rel="noreferrer">
+        <div className="mt-8 flex items-center gap-6 text-neutral-200">
+          <a href="https://github.com/VinayVarmaB2004" target="_blank" rel="noreferrer" aria-label="GitHub">
             <FaGithub size={22} />
           </a>
-
-          <a href="https://linkedin.com/in/vinayvarmab04" target="_blank" rel="noreferrer">
+          <a href="https://linkedin.com/in/vinayvarmab04" target="_blank" rel="noreferrer" aria-label="LinkedIn">
             <FaLinkedin size={22} />
           </a>
-
-          <a href="mailto:vinaybodakonda@gmail.com">
+          <a href="mailto:vinaybodakonda@gmail.com" aria-label="Email">
             <FaEnvelope size={22} />
           </a>
-
         </div>
       </motion.div>
-
-      {/* Right Side */}
-      <motion.div
-        className="lg:w-1/2 flex justify-center mt-16 lg:mt-0"
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.6 }}
-      >
-        <div className="relative w-80 h-80 flex items-center justify-center">
-
-          <div className="absolute w-80 h-80 rounded-full bg-blue-500 blur-3xl opacity-30"></div>
-
-          {/* Profile Image */}
-<img
-  src="/ecavp.jpg"
-  alt="Vinay Bodakonda"
-  className="w-72 h-72 rounded-full object-cover border-4 border-blue-500 z-10"
-/>
-
-        </div>
-      </motion.div>
-
     </section>
   );
 }
