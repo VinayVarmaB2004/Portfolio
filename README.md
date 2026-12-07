@@ -1,16 +1,40 @@
-# React + Vite
+Bodakonda Vinay | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the source code for my personal portfolio website, built to showcase my profile, technical skills, professional experience, projects, and achievements.
 
-Currently, two official plugins are available:
+ABOUT
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A personal portfolio developed to present my journey as a Computer Science graduate, including my experience in data analytics, full-stack development, software testing, and AI-driven solutions.
 
-## React Compiler
+TECH STACK
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Frontend: React, JavaScript, HTML, CSS
 
-## Expanding the ESLint configuration
+Build Tool: Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Styling: CSS
+
+FEATURES
+
+Responsive portfolio website with a clean and user-friendly interface.
+
+Sections covering Profile, Technical Skills, Experience, Projects, Education, and Contact Information.
+
+Direct links to GitHub repositories, live projects, and professional profiles.
+
+RUN LOCALLY
+
+1. Clone the repository.
+2. Install dependencies using npm install.
+3. Start the development server using npm run dev.
+4. Open the local URL displayed in the terminal.
+
+LIVE PORTFOLIO
+
+https://vinaybodakondaportfolio.vercel.app/
+
+CONNECT
+
+LinkedIn: https://www.linkedin.com/in/vinayvarmab04/
+
+GitHub: https://github.com/VinayVarmaB2004
